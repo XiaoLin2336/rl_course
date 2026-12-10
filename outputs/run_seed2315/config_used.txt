@@ -1,0 +1,4 @@
+env=CartPole-v1
+seed=2315
+steps=500
+output=outputs/run_seed2315
