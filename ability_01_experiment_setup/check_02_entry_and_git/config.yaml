@@ -1,0 +1,4 @@
+env_name: CartPole-v1
+seed: 2315
+train_steps: 500
+output_dir: outputs/run_seed2315

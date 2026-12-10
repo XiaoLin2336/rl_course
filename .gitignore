@@ -1,5 +1,14 @@
+# Virtual environments (never commit)
 .venv/
 .venv_verify/
+
+# Python cache
 __pycache__/
 *.pyc
 *.pyo
+
+# Editor / OS
+.vscode/
+
+# NOTE: evidence files (.log, .mp4, models, CSV) are intentionally NOT ignored,
+# because the checklist requires them as proof. Only exclude environments and caches.
