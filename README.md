@@ -59,7 +59,7 @@ pip check
 
 | 能力点 | 目录 | 核验项子目录 | 属性 |
 |---|---|---|---|
-| 2 网格寻路策略实现 | `ability_02_grid_world/` | check_04_grid_env、check_05_value_iteration、check_06_q_learning | 基础 |
+| 2 网格寻路策略实现 | `ability_02_grid_world/` | check_04_grid_env <br> check_05_value_iteration <br> check_06_q_learning | 基础 |
 | 3 移动机器人训练环境构建 | `ability_03_mobile_robot/` | check_07_diff_drive_env、check_08_gymnasium_check、check_09_reward_termination | 基础 |
 | 4 PPO 策略训练与独立评估 | `ability_04_ppo_cartpole/` | check_10_ppo_train、check_11_independent_eval、check_12_standalone_inference | 基础 |
 | 5 机器人训练调试与改进 | `ability_05_robot_debug/` | check_13_ppo_reach、check_14_reward_ablation、check_15_fault_injection | 基础 |
