@@ -1,6 +1,6 @@
 """能力点2 核验4：自建网格世界四类测试。
 
-运行：.venv/Scripts/python.exe ability_02_grid_world/check_04_grid_env/test_grid_world.py
+运行：.venv/Scripts/python.exe 02_grid_world/check_04_grid_env/test_grid_world.py
 生成：csv_test/move_test.csv / csv_test/blocked_test.csv /
       csv_test/reach_test.csv / csv_test/timeout_test.csv /
       test_summary.txt

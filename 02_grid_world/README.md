@@ -1,6 +1,6 @@
 # 能力点 2 · 网格寻路策略实现能力（基础）
 
-> 核验 4–6 ｜ 目录 `ability_02_grid_world/` ｜ [返回总索引](../README.md)
+> 核验 4–6 ｜ 目录 `02_grid_world/` ｜ [返回总索引](../README.md)
 
 ## 状态总览
 
@@ -24,7 +24,7 @@
   - `check_04_grid_env/csv_test/reach_test.csv` — 到达：`1→6→11→12→13→14→15`，6 步，`terminated=True`
   - `check_04_grid_env/csv_test/timeout_test.csv` — 超时：1↔6 往返 10 步，`truncated=True`
   - `check_04_grid_env/test_summary.txt` — 4/4 PASS 汇总
-- **复现命令**（工程根目录）：`.venv\Scripts\python.exe ability_02_grid_world\check_04_grid_env\test_grid_world.py`
+- **复现命令**（工程根目录）：`.venv\Scripts\python.exe 02_grid_world\check_04_grid_env\test_grid_world.py`
 - **结果**：4/4 PASS；重跑后 5 个证据文件 SHA-256 全部一致，现场可复现。
 
 ## 核验 5 · 值迭代求解网格寻路（已完成）
@@ -41,7 +41,7 @@
   - `check_05_value_iteration/csv_test/policy_rollout.csv` — 逐起点逐回合执行路径
   - `check_05_value_iteration/csv_test/start_summary.csv` — 每个起点的到达结果
   - `check_05_value_iteration/test_summary.txt` — 3/3 PASS 汇总
-- **复现命令**（工程根目录）：`.venv\Scripts\python.exe ability_02_grid_world\check_05_value_iteration\value_iteration.py`
+- **复现命令**（工程根目录）：`.venv\Scripts\python.exe 02_grid_world\check_05_value_iteration\value_iteration.py`
 - **稳定性**：重跑后 6 个证据文件 SHA-256 全部一致，现场可复现。
 
 ## 核验 6 · Q-learning 求解网格寻路（已完成）
@@ -59,7 +59,7 @@
   - `check_06_q_learning/csv_test/start_summary.csv` — 每个起点的到达结果（22 行全 True）
   - `check_06_q_learning/train_config.txt` — 超参与种子 2415
   - `check_06_q_learning/test_summary.txt` — 3/3 PASS 汇总
-- **复现命令**（工程根目录）：`.venv\Scripts\python.exe ability_02_grid_world\check_06_q_learning\q_learning.py`
+- **复现命令**（工程根目录）：`.venv\Scripts\python.exe 02_grid_world\check_06_q_learning\q_learning.py`
 - **稳定性**：重跑后 7 个证据文件 SHA-256 全部一致，现场可复现。
 
 ## 种子规则

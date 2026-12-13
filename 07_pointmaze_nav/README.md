@@ -1,6 +1,6 @@
 # 能力点 7 · 物理仿真导航策略训练能力（基础）
 
-> 核验 19–21 ｜ 目录 `ability_07_pointmaze_nav/` ｜ [返回总索引](../README.md)
+> 核验 19–21 ｜ 目录 `07_pointmaze_nav/` ｜ [返回总索引](../README.md)
 
 ## 状态总览
 

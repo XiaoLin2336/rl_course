@@ -1,7 +1,7 @@
 """Check 3: CartPole-v1 random policy.
 
 Run from any directory:
-    python ability_01_experiment_setup/check_03_cartpole_random/cartpole_random.py
+    python 01_experiment_setup/check_03_cartpole_random/cartpole_random.py
 
 Evidence is written to runs/seed<seed>/ next to this script.
 """

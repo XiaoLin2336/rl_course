@@ -1,6 +1,6 @@
 # 能力点 9 · 算法对比与稳健策略部署能力（进阶）
 
-> 核验 25–27 ｜ 目录 `ability_09_advanced_robust/` ｜ [返回总索引](../README.md)
+> 核验 25–27 ｜ 目录 `09_advanced_robust/` ｜ [返回总索引](../README.md)
 
 ## 状态总览
 

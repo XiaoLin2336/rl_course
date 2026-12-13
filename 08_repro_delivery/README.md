@@ -1,6 +1,6 @@
 # 能力点 8 · 控制工程复现与交付能力（基础）
 
-> 核验 22–24 ｜ 目录 `ability_08_repro_delivery/` ｜ [返回总索引](../README.md)
+> 核验 22–24 ｜ 目录 `08_repro_delivery/` ｜ [返回总索引](../README.md)
 
 ## 状态总览
 
@@ -15,7 +15,7 @@
 - **清单要求**：整理移动机器人、机械臂和导航工程，编写 README、资源清单、配置、训练及评估入口，提交 Git。
 - **达成标准**：至少 5 次有意义提交；README 含安装、训练、推理和证据索引；模型、配置、来源、版本一一对应，无个人绝对路径。
 - **计划目录**：`check_22_git_project/`
-- **当前基础**：工程根已有总 README 与 10 个能力点分 README，依赖锁定于根目录 `requirements-lock.txt`，提交记录见 `ability_01_experiment_setup/check_02_entry_and_git/git_log.txt`。
+- **当前基础**：工程根已有总 README 与 10 个能力点分 README，依赖锁定于根目录 `requirements-lock.txt`，提交记录见 `01_experiment_setup/check_02_entry_and_git/git_log.txt`。
 
 ## 核验 23 · 在干净环境中复现验收（待完成）
 

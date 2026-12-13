@@ -4,7 +4,7 @@
 训练后导出 Q 表、训练曲线、失败轨迹；从所有可达非终点格执行贪心策略测试。
 
 运行（工程根目录 D:\\work\\rl_course）：
-  .venv\\Scripts\\python.exe ability_02_grid_world\\check_06_q_learning\\q_learning.py
+  .venv\\Scripts\\python.exe 02_grid_world\\check_06_q_learning\\q_learning.py
 """
 from __future__ import annotations
 

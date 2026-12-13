@@ -1,6 +1,6 @@
 """能力点2 核验5：在核验4的 5x5 网格上实现值迭代，并从所有可达非终点格执行策略。
 
-运行：.venv/Scripts/python.exe ability_02_grid_world/check_05_value_iteration/value_iteration.py
+运行：.venv/Scripts/python.exe 02_grid_world/check_05_value_iteration/value_iteration.py
 
 地图与环境直接复用核验4（check_04_grid_env/map.json 与 grid_world.py），
 保证第 5 项与第 4 项是同一网格。值迭代在从环境推导出的确定性 MDP 模型上进行；

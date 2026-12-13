@@ -1,6 +1,6 @@
 # 能力点 4 · PPO 策略训练与独立评估能力（基础）
 
-> 核验 10–12 ｜ 目录 `ability_04_ppo_cartpole/` ｜ [返回总索引](../README.md)
+> 核验 10–12 ｜ 目录 `04_ppo_cartpole/` ｜ [返回总索引](../README.md)
 
 ## 状态总览
 

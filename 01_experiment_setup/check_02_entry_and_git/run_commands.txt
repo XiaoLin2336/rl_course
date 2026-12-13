@@ -5,13 +5,13 @@
 
 # --- 运行 A: seed=2415 ---
 # config.yaml: seed: 2415 / output_dir: outputs/run_seed2415
-(.venv) python ability_01_experiment_setup/check_02_entry_and_git/run.py
+(.venv) python 01_experiment_setup/check_02_entry_and_git/run.py
 # 生效配置: {'env_name': 'CartPole-v1', 'seed': 2415, 'train_steps': 500, 'output_dir': 'outputs/run_seed2415'}
 # 输出: outputs/run_seed2415/config_used.txt  -> 另存为 config_used_seed2415.txt
 
 # --- 运行 B: 修改 config.yaml 后重跑 seed=2416 ---
 # config.yaml: seed: 2416 / output_dir: outputs/run_seed2416
-(.venv) python ability_01_experiment_setup/check_02_entry_and_git/run.py
+(.venv) python 01_experiment_setup/check_02_entry_and_git/run.py
 # 生效配置: {'env_name': 'CartPole-v1', 'seed': 2416, 'train_steps': 500, 'output_dir': 'outputs/run_seed2416'}
 # 输出: outputs/run_seed2416/config_used.txt  -> 另存为 config_used_seed2416.txt
 

@@ -13,16 +13,16 @@
 
 | 能力点 | 说明文档 | 核验 | 完成度 | 自查日期 |
 |---|---|---|---|---|
-| 1 实验工程配置与运行 | [ability_01_experiment_setup/README.md](ability_01_experiment_setup/README.md) | 1–3 | 3/3 已完成 | 2026-12-10 |
-| 2 网格寻路策略实现 | [ability_02_grid_world/README.md](ability_02_grid_world/README.md) | 4–6 | 3/3 已完成 | 2026-12-13 |
-| 3 移动机器人训练环境构建 | [ability_03_mobile_robot/README.md](ability_03_mobile_robot/README.md) | 7–9 | 0/3 |
-| 4 PPO 策略训练与独立评估 | [ability_04_ppo_cartpole/README.md](ability_04_ppo_cartpole/README.md) | 10–12 | 0/3 |
-| 5 机器人训练调试与改进 | [ability_05_robot_debug/README.md](ability_05_robot_debug/README.md) | 13–15 | 0/3 |
-| 6 机械臂到点控制训练 | [ability_06_reacher_arm/README.md](ability_06_reacher_arm/README.md) | 16–18 | 0/3 |
-| 7 物理仿真导航策略训练 | [ability_07_pointmaze_nav/README.md](ability_07_pointmaze_nav/README.md) | 19–21 | 0/3 |
-| 8 控制工程复现与交付 | [ability_08_repro_delivery/README.md](ability_08_repro_delivery/README.md) | 22–24 | 0/3 |
-| 9 算法对比与稳健策略部署 | [ability_09_advanced_robust/README.md](ability_09_advanced_robust/README.md) | 25–27 | 0/3 |
-| 10 足式与人形机器人控制 | [ability_10_leg_humanoid/README.md](ability_10_leg_humanoid/README.md) | 28–30 | 0/3 |
+| 1 实验工程配置与运行 | [01_experiment_setup/README.md](01_experiment_setup/README.md) | 1–3 | 3/3 已完成 | 2026-12-10 |
+| 2 网格寻路策略实现 | [02_grid_world/README.md](02_grid_world/README.md) | 4–6 | 3/3 已完成 | 2026-12-13 |
+| 3 移动机器人训练环境构建 | [03_mobile_robot/README.md](03_mobile_robot/README.md) | 7–9 | 0/3 |
+| 4 PPO 策略训练与独立评估 | [04_ppo_cartpole/README.md](04_ppo_cartpole/README.md) | 10–12 | 0/3 |
+| 5 机器人训练调试与改进 | [05_robot_debug/README.md](05_robot_debug/README.md) | 13–15 | 0/3 |
+| 6 机械臂到点控制训练 | [06_reacher_arm/README.md](06_reacher_arm/README.md) | 16–18 | 0/3 |
+| 7 物理仿真导航策略训练 | [07_pointmaze_nav/README.md](07_pointmaze_nav/README.md) | 19–21 | 0/3 |
+| 8 控制工程复现与交付 | [08_repro_delivery/README.md](08_repro_delivery/README.md) | 22–24 | 0/3 |
+| 9 算法对比与稳健策略部署 | [09_advanced_robust/README.md](09_advanced_robust/README.md) | 25–27 | 0/3 |
+| 10 足式与人形机器人控制 | [10_leg_humanoid/README.md](10_leg_humanoid/README.md) | 28–30 | 0/3 |
 
 ---
 
@@ -49,10 +49,10 @@ pip check
 
 | 核验 | 命令（在工程根目录执行） |
 |---|---|
-| 核验 3 · CartPole 随机策略 | `.venv\Scripts\python.exe ability_01_experiment_setup\check_03_cartpole_random\cartpole_random.py` |
-| 核验 4 · 网格世界四类测试 | `.venv\Scripts\python.exe ability_02_grid_world\check_04_grid_env\test_grid_world.py` |
-| 核验 5 · 值迭代求解网格寻路 | `.venv\Scripts\python.exe ability_02_grid_world\check_05_value_iteration\value_iteration.py` |
-| 核验 6 · Q-learning 求解网格寻路 | `.venv\Scripts\python.exe ability_02_grid_world\check_06_q_learning\q_learning.py` |
+| 核验 3 · CartPole 随机策略 | `.venv\Scripts\python.exe 01_experiment_setup\check_03_cartpole_random\cartpole_random.py` |
+| 核验 4 · 网格世界四类测试 | `.venv\Scripts\python.exe 02_grid_world\check_04_grid_env\test_grid_world.py` |
+| 核验 5 · 值迭代求解网格寻路 | `.venv\Scripts\python.exe 02_grid_world\check_05_value_iteration\value_iteration.py` |
+| 核验 6 · Q-learning 求解网格寻路 | `.venv\Scripts\python.exe 02_grid_world\check_06_q_learning\q_learning.py` |
 
 运行的配置来自根目录 `config.yaml`（环境名、种子、训练步数、输出目录），集中管理。
 
