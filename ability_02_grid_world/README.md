@@ -7,7 +7,7 @@
 | 核验 | 子目录 | 内容 | 状态 |
 |---|---|---|---|
 | 4 | `check_04_grid_env/` | 自建 5×5 网格世界环境 | 已完成 |
-| 5 | `check_05_value_iteration/` | 值迭代求解网格寻路 | 待完成 |
+| 5 | `check_05_value_iteration/` | 值迭代求解网格寻路 | 已完成 |
 | 6 | `check_06_q_learning/` | Q-learning 求解网格寻路 | 待完成 |
 
 ## 核验 4 · 自建网格世界环境（已完成）
@@ -27,11 +27,22 @@
 - **复现命令**（工程根目录）：`.venv\Scripts\python.exe ability_02_grid_world\check_04_grid_env\test_grid_world.py`
 - **结果**：4/4 PASS；重跑后 5 个证据文件 SHA-256 全部一致，现场可复现。
 
-## 核验 5 · 值迭代求解网格寻路（待完成）
+## 核验 5 · 值迭代求解网格寻路（已完成）
 
 - **清单要求**：在第 4 项网格上实现值迭代，输出动作表，并从所有可达非终点格逐一执行策略。
 - **达成标准**：每个起点均在 50 步内到达目标；动作表、迭代停止记录和逐起点路径可核验，不以公式推导代替运行。
-- **计划目录**：`check_05_value_iteration/`
+- **实现**：复用第 4 项的 `map.json` 与 `grid_world.py`（同一网格）；从环境推导确定性 MDP 模型做值迭代（GAMMA=0.9，THETA=1e-9），第 7 轮收敛（delta=0）；策略验证调用**真实 `GridWorld.step`** 从 22 个可达非终点格逐一执行，不是公式推导。
+- **结果**：22/22 起点全部到达目标 15，最多 6 步（≤50）；起点 1 走最短路径 `1→6→11→12→13→14→15`。
+- **文件**（相对本目录）：
+  - `check_05_value_iteration/value_iteration.py` — 值迭代与验证脚本
+  - `check_05_value_iteration/csv_test/iteration_log.csv` — 迭代停止记录（7 轮 delta 递减至 0）
+  - `check_05_value_iteration/csv_test/value_table.csv` — 23 个状态的值
+  - `check_05_value_iteration/csv_test/action_table.csv` — 22 个非终点状态的动作表
+  - `check_05_value_iteration/csv_test/policy_rollout.csv` — 逐起点逐回合执行路径
+  - `check_05_value_iteration/csv_test/start_summary.csv` — 每个起点的到达结果
+  - `check_05_value_iteration/test_summary.txt` — 3/3 PASS 汇总
+- **复现命令**（工程根目录）：`.venv\Scripts\python.exe ability_02_grid_world\check_05_value_iteration\value_iteration.py`
+- **稳定性**：重跑后 6 个证据文件 SHA-256 全部一致，现场可复现。
 
 ## 核验 6 · Q-learning 求解网格寻路（待完成）
 

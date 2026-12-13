@@ -14,7 +14,7 @@
 | 能力点 | 说明文档 | 核验 | 完成度 |
 |---|---|---|---|
 | 1 实验工程配置与运行 | [ability_01_experiment_setup/README.md](ability_01_experiment_setup/README.md) | 1–3 | 3/3 已完成 |
-| 2 网格寻路策略实现 | [ability_02_grid_world/README.md](ability_02_grid_world/README.md) | 4–6 | 1/3（核验4已完成） |
+| 2 网格寻路策略实现 | [ability_02_grid_world/README.md](ability_02_grid_world/README.md) | 4–6 | 2/3（核验4、5已完成） |
 | 3 移动机器人训练环境构建 | [ability_03_mobile_robot/README.md](ability_03_mobile_robot/README.md) | 7–9 | 0/3 |
 | 4 PPO 策略训练与独立评估 | [ability_04_ppo_cartpole/README.md](ability_04_ppo_cartpole/README.md) | 10–12 | 0/3 |
 | 5 机器人训练调试与改进 | [ability_05_robot_debug/README.md](ability_05_robot_debug/README.md) | 13–15 | 0/3 |
@@ -51,6 +51,7 @@ pip check
 |---|---|
 | 核验 3 · CartPole 随机策略 | `.venv\Scripts\python.exe ability_01_experiment_setup\check_03_cartpole_random\cartpole_random.py` |
 | 核验 4 · 网格世界四类测试 | `.venv\Scripts\python.exe ability_02_grid_world\check_04_grid_env\test_grid_world.py` |
+| 核验 5 · 值迭代求解网格寻路 | `.venv\Scripts\python.exe ability_02_grid_world\check_05_value_iteration\value_iteration.py` |
 
 运行的配置来自根目录 `config.yaml`（环境名、种子、训练步数、输出目录），集中管理。
 
@@ -78,7 +79,7 @@ pip check
 | 核验 | 目录 | 证据文件 / 相对路径 | 状态 |
 |---|---|---|---|
 | 4 自建网格世界环境 | `ability_02_grid_world/check_04_grid_env/` | `map.json`、`grid_world.py`、`test_grid_world.py`、`csv_test/move_test.csv`、`csv_test/blocked_test.csv`、`csv_test/reach_test.csv`、`csv_test/timeout_test.csv`、`test_summary.txt` | 已完成 |
-| 5 值迭代求解网格寻路 | `ability_02_grid_world/check_05_value_iteration/` | — | 待完成 |
+| 5 值迭代求解网格寻路 | `ability_02_grid_world/check_05_value_iteration/` | `value_iteration.py`、`csv_test/iteration_log.csv`、`csv_test/value_table.csv`、`csv_test/action_table.csv`、`csv_test/policy_rollout.csv`、`csv_test/start_summary.csv`、`test_summary.txt` | 已完成 |
 | 6 Q-learning 求解网格寻路 | `ability_02_grid_world/check_06_q_learning/` | — | 待完成 |
 
 ### 能力点 3–10（规划，核验 7–30）
