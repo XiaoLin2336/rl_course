@@ -1,0 +1,10 @@
+{
+  "name": "S1_grid_5x5",
+  "rows": 5, "cols": 5,
+  "start": 1, "goal": 15,
+  "goal_rule": "2315 mod 25 = 15",
+  "forbidden": [3, 8],
+  "forbidden_rc": [[1,3],[2,3]],
+  "max_steps": 50,
+  "timeout_test_max_steps": 10
+}

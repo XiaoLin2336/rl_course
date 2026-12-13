@@ -1,0 +1,7 @@
+step,action,action_name,pos_before,pos_after,reward,terminated,truncated,blocked,reason
+1,1,下,1,6,-1,False,False,False,
+2,1,下,6,11,-1,False,False,False,
+3,3,右,11,12,-1,False,False,False,
+4,3,右,12,13,-1,False,False,False,
+5,3,右,13,14,-1,False,False,False,
+6,3,右,14,15,1,True,False,False,reached_goal

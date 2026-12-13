@@ -1,0 +1,4 @@
+step,action,action_name,pos_before,pos_after,reward,terminated,truncated,blocked,reason
+1,0,上,1,1,-2,False,False,True,out_of_boundary
+2,3,右,1,2,-1,False,False,False,
+3,3,右,2,2,-2,False,False,True,forbidden_cell

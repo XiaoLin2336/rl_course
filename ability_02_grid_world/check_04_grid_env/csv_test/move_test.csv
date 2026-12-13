@@ -1,0 +1,4 @@
+step,action,action_name,pos_before,pos_after,reward,terminated,truncated,blocked,reason
+1,1,下,1,6,-1,False,False,False,
+2,3,右,6,7,-1,False,False,False,
+3,1,下,7,12,-1,False,False,False,
