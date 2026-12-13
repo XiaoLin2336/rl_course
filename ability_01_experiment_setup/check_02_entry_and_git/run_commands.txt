@@ -1,31 +1,18 @@
-﻿**********************
-Windows PowerShell 脚本开始
-开始时间: 20261210084453
-用户名: DESKTOP-3E27LCI\User
-RunAs 用户: DESKTOP-3E27LCI\User
-配置名称: 
-计算机: DESKTOP-3E27LCI (Microsoft Windows NT 10.0.26300.0)
-主机应用程序: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "d:\Program Files\Microsoft VS Code\c1c08d4bc3\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
-进程 ID: 6552
-PSVersion: 5.1.26100.9444
-PSEdition: Desktop
-PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9444
-BuildVersion: 10.0.26100.9444
-CLRVersion: 4.0.30319.42000
-WSManStackVersion: 3.0
-PSRemotingProtocolVersion: 2.3
-SerializationVersion: 1.1.0.1
-**********************
-已启动脚本，输出文件为 environment\run_commands.txt
-]633;D;0]633;A]633;P;Cwd=D:\x5cwork\x5crl_course;b5769f4c-390f-4d9c-b8bd-ba44fbd260f9PS D:\work\rl_course> ]633;B
-(.venv) python run.py
+﻿# 工作目录: 工程根目录 rl_course（.venv 已激活）
+# 说明: 核验2「可修改的工程入口」——修改 config.yaml 的种子与输出目录后，
+#       run.py 读取生效并把实际使用的配置写入对应输出目录。
+#       开发种子按清单规则取 学号后四位2315 + 100/101 = 2415 / 2416。
 
-]633;D;0]633;A]633;P;Cwd=D:\x5cwork\x5crl_course;b5769f4c-390f-4d9c-b8bd-ba44fbd260f9PS D:\work\rl_course> ]633;B
-(.venv) python run.py
+# --- 运行 A: seed=2415 ---
+# config.yaml: seed: 2415 / output_dir: outputs/run_seed2415
+(.venv) python ability_01_experiment_setup/check_02_entry_and_git/run.py
+# 生效配置: {'env_name': 'CartPole-v1', 'seed': 2415, 'train_steps': 500, 'output_dir': 'outputs/run_seed2415'}
+# 输出: outputs/run_seed2415/config_used.txt  -> 另存为 config_used_seed2415.txt
 
-]633;D;0]633;A]633;P;Cwd=D:\x5cwork\x5crl_course;b5769f4c-390f-4d9c-b8bd-ba44fbd260f9PS D:\work\rl_course> ]633;B
-(.venv) Stop-Transcript
-**********************
-Windows PowerShell 脚本结束
-结束时间: 20261210084540
-**********************
+# --- 运行 B: 修改 config.yaml 后重跑 seed=2416 ---
+# config.yaml: seed: 2416 / output_dir: outputs/run_seed2416
+(.venv) python ability_01_experiment_setup/check_02_entry_and_git/run.py
+# 生效配置: {'env_name': 'CartPole-v1', 'seed': 2416, 'train_steps': 500, 'output_dir': 'outputs/run_seed2416'}
+# 输出: outputs/run_seed2416/config_used.txt  -> 另存为 config_used_seed2416.txt
+
+# 结论: 两次种子/输出目录均实际生效，结果分目录保存（config_used_seed2415.txt / config_used_seed2416.txt）。

@@ -1,0 +1,6 @@
+episode,steps,cumulative_reward,terminated,truncated
+1,18,18,True,False
+2,32,32,True,False
+3,17,17,True,False
+4,15,15,True,False
+5,14,14,True,False

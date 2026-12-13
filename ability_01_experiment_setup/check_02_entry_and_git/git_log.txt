@@ -1,3 +1,6 @@
-﻿810acbbc feat: 宸ョ▼鍏ュ彛涓庡彲淇敼閰嶇疆
-5e7b7465 feat: 宸ョ▼鍏ュ彛涓庡彲淇敼閰嶇疆
-8e926a55 firat save
+ab38b3e 2026-12-10 chore: 清理已迁移的冗余目录 environment/outputs 及远程 .vscode
+c86d9d1 2026-12-10 refactor: 按能力点标准规范重构工程目录并迁移证据
+d896724 2026-12-10 docs: 更新提交记录
+810acbb 2026-12-10 feat: 工程入口与可修改配置
+5e7b746 2026-12-10 feat: 工程入口与可修改配置
+8e926a5 2026-12-09 firat save

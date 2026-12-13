@@ -52,8 +52,8 @@ pip check
 | 核验 | 目录 | 证据文件 / 相对路径 | 状态 |
 |---|---|---|---|
 | 1 独立实验环境 | `ability_01_experiment_setup/check_01_environment/` | `env_info.txt`、`pip_check.log`、`requirements-lock.txt`、`reproduce.log` | 已完成 |
-| 2 可修改工程入口 | `ability_01_experiment_setup/check_02_entry_and_git/` | `config.yaml`、`run.py`、`run_commands.txt`、`git_log.txt`、`config_used_seed2315.txt`、`config_used_seed2984.txt` | 已完成 |
-| 3 CartPole 随机策略 | `ability_01_experiment_setup/check_03_cartpole_random/` | `cartpole_random.py`、`runs/seed<seed>/episodes.csv`、`episodes_rerun.csv`、`consistency_check.txt`、`videos/` | 待运行脚本 |
+| 2 可修改工程入口 | `ability_01_experiment_setup/check_02_entry_and_git/` | `config.yaml`、`run.py`、`run_commands.txt`、`git_log.txt`、`config_used_seed2415.txt`、`config_used_seed2416.txt` | 已完成 |
+| 3 CartPole 随机策略 | `ability_01_experiment_setup/check_03_cartpole_random/` | `cartpole_random.py`、`runs/seed2415/episodes.csv`、`runs/seed2415/episodes_rerun.csv`、`runs/seed2415/consistency_check.txt`、`runs/seed2415/videos/rl-video-episode-0.mp4` | 已完成 |
 
 ### 能力点 2–10（规划，核验 4–30）
 
