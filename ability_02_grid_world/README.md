@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 4 | `check_04_grid_env/` | 自建 5×5 网格世界环境 | 已完成 |
 | 5 | `check_05_value_iteration/` | 值迭代求解网格寻路 | 已完成 |
-| 6 | `check_06_q_learning/` | Q-learning 求解网格寻路 | 待完成 |
+| 6 | `check_06_q_learning/` | Q-learning 求解网格寻路 | 已完成 |
 
 ## 核验 4 · 自建网格世界环境（已完成）
 
@@ -44,11 +44,23 @@
 - **复现命令**（工程根目录）：`.venv\Scripts\python.exe ability_02_grid_world\check_05_value_iteration\value_iteration.py`
 - **稳定性**：重跑后 6 个证据文件 SHA-256 全部一致，现场可复现。
 
-## 核验 6 · Q-learning 求解网格寻路（待完成）
+## 核验 6 · Q-learning 求解网格寻路（已完成）
 
 - **清单要求**：在同一网格上实现 Q-learning，保存 Q 表、训练曲线及贪心策略轨迹。
 - **达成标准**：实际执行采样与 Q 值更新；从所有可达非终点格测试，至少 80% 在 50 步内到达；保留失败轨迹与训练配置。
-- **计划目录**：`check_06_q_learning/`
+- **实现**：复用第 4 项的 `map.json` 与 `grid_world.py`（同一网格）；ε-greedy 采样 + Q 值更新（ALPHA=0.1，GAMMA=0.9，ε 从 1.0 线性衰减到 0.05，每回合从可达非终点格随机起点，1000 回合，种子 2415）；训练后冻结 Q 表，用贪心策略从真实 `GridWorld.step` 逐一测试。
+- **结果**：22/22 起点全部到达目标 15（100%，门槛 80%），平均 3.32 步（≤50）；1000 回合中 51 个失败回合（早期探索，编号 1–313）的 2550 行逐步轨迹全部保留，未丢弃失败回合。
+- **文件**（相对本目录）：
+  - `check_06_q_learning/q_learning.py` — Q-learning 训练与验证脚本
+  - `check_06_q_learning/csv_test/q_table.csv` — 收敛后的 Q 表（状态×动作）
+  - `check_06_q_learning/csv_test/training_curve.csv` — 1000 回合逐回合回报/步数/成功标志
+  - `check_06_q_learning/csv_test/failed_trajectories.csv` — 51 个失败回合的 2550 行逐步轨迹
+  - `check_06_q_learning/csv_test/greedy_rollout.csv` — 22 个起点的贪心策略逐步轨迹
+  - `check_06_q_learning/csv_test/start_summary.csv` — 每个起点的到达结果（22 行全 True）
+  - `check_06_q_learning/train_config.txt` — 超参与种子 2415
+  - `check_06_q_learning/test_summary.txt` — 3/3 PASS 汇总
+- **复现命令**（工程根目录）：`.venv\Scripts\python.exe ability_02_grid_world\check_06_q_learning\q_learning.py`
+- **稳定性**：重跑后 7 个证据文件 SHA-256 全部一致，现场可复现。
 
 ## 种子规则
 
