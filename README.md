@@ -11,10 +11,10 @@
 
 ## 能力点索引
 
-| 能力点 | 说明文档 | 核验 | 完成度 |
+| 能力点 | 说明文档 | 核验 | 完成度 | 自查日期 |
 |---|---|---|---|
-| 1 实验工程配置与运行 | [ability_01_experiment_setup/README.md](ability_01_experiment_setup/README.md) | 1–3 | 3/3 已完成 |
-| 2 网格寻路策略实现 | [ability_02_grid_world/README.md](ability_02_grid_world/README.md) | 4–6 | 3/3 已完成 |
+| 1 实验工程配置与运行 | [ability_01_experiment_setup/README.md](ability_01_experiment_setup/README.md) | 1–3 | 3/3 已完成 | 2026-12-10 |
+| 2 网格寻路策略实现 | [ability_02_grid_world/README.md](ability_02_grid_world/README.md) | 4–6 | 3/3 已完成 | 2026-12-13 |
 | 3 移动机器人训练环境构建 | [ability_03_mobile_robot/README.md](ability_03_mobile_robot/README.md) | 7–9 | 0/3 |
 | 4 PPO 策略训练与独立评估 | [ability_04_ppo_cartpole/README.md](ability_04_ppo_cartpole/README.md) | 10–12 | 0/3 |
 | 5 机器人训练调试与改进 | [ability_05_robot_debug/README.md](ability_05_robot_debug/README.md) | 13–15 | 0/3 |
