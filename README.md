@@ -60,14 +60,14 @@ pip check
 | 能力点 | 目录 | 核验项子目录 | 属性 |
 |---|---|---|---|
 | 2 网格寻路策略实现 | `ability_02_grid_world/` | check_04_grid_env <br> check_05_value_iteration <br> check_06_q_learning | 基础 |
-| 3 移动机器人训练环境构建 | `ability_03_mobile_robot/` | check_07_diff_drive_env、check_08_gymnasium_check、check_09_reward_termination | 基础 |
-| 4 PPO 策略训练与独立评估 | `ability_04_ppo_cartpole/` | check_10_ppo_train、check_11_independent_eval、check_12_standalone_inference | 基础 |
-| 5 机器人训练调试与改进 | `ability_05_robot_debug/` | check_13_ppo_reach、check_14_reward_ablation、check_15_fault_injection | 基础 |
-| 6 机械臂到点控制训练 | `ability_06_reacher_arm/` | check_16_obs_action、check_17_sac_train、check_18_frozen_eval | 基础 |
-| 7 物理仿真导航策略训练 | `ability_07_pointmaze_nav/` | check_19_env、check_20_sac_train、check_21_generalization | 基础 |
-| 8 控制工程复现与交付 | `ability_08_repro_delivery/` | check_22_git_project、check_23_clean_env_repro、check_24_delivery_demo | 基础 |
-| 9 算法对比与稳健策略部署 | `ability_09_advanced_robust/` | check_25_crossq_sac、check_26_action_gain、check_27_onnx_deploy | 进阶 |
-| 10 足式与人形机器人控制 | `ability_10_leg_humanoid/` | check_28_ant_forward、check_29_ant_velocity、check_30_humanoid | 进阶 |
+| 3 移动机器人训练环境构建 | `ability_03_mobile_robot/` | check_07_diff_drive_env <br> check_08_gymnasium_check <br> check_09_reward_termination | 基础 |
+| 4 PPO 策略训练与独立评估 | `ability_04_ppo_cartpole/` | check_10_ppo_train <br> check_11_independent_eval <br> check_12_standalone_inference | 基础 |
+| 5 机器人训练调试与改进 | `ability_05_robot_debug/` | check_13_ppo_reach <br> check_14_reward_ablation <br> check_15_fault_injection | 基础 |
+| 6 机械臂到点控制训练 | `ability_06_reacher_arm/` | check_16_obs_action <br> check_17_sac_train <br> check_18_frozen_eval | 基础 |
+| 7 物理仿真导航策略训练 | `ability_07_pointmaze_nav/` | check_19_env <br> check_20_sac_train <br> check_21_generalization | 基础 |
+| 8 控制工程复现与交付 | `ability_08_repro_delivery/` | check_22_git_project <br> check_23_clean_env_repro <br> check_24_delivery_demo | 基础 |
+| 9 算法对比与稳健策略部署 | `ability_09_advanced_robust/` | check_25_crossq_sac <br> check_26_action_gain <br> check_27_onnx_deploy | 进阶 |
+| 10 足式与人形机器人控制 | `ability_10_leg_humanoid/` | check_28_ant_forward <br> check_29_ant_velocity <br> check_30_humanoid | 进阶 |
 
 每个核验目录已放 `.gitkeep` 占位，做到哪项就把该项证据填进对应目录，并在上表更新状态与相对路径。
 
